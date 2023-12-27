@@ -1,3 +1,5 @@
+# Validation on inputs
+
 Inputs get validated in following usecases:
 
 ### Client side
