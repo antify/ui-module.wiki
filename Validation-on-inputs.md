@@ -2,7 +2,7 @@ Inputs get validated in following usecases:
 
 ### Client side
 - On blur out of an input element (loosing focus state)
-- If there's an initial value for an input element
+- If there's an initial value for an input element (value is not null)
 - Before submitting the form, all elements of the whole form get validated
 
 ### Server side
