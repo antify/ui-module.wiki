@@ -11,3 +11,23 @@ Inputs get validated in following usecases:
 
 ## Server side
 - On reading the request body from a http request (post or put), all elements of the whole form get validated
+
+# CRUD behave
+This section defines, how the interaction from the users action throught the server back to the client for CRUD operations should looks like.
+
+## Create
+
+## Read
+
+## Update
+
+## Delete
+- User click delete button
+- App shows dialog with 'Do you really want to delete this entry?' with option to "Delete" and "Cancel"
+- User click "Delete" button
+- App send DELETE request to the server
+- Server verifies authentication and authorization - throw 401 or 403 on failure
+-- On 401 - application redirects to login page
+-- On 403 - application toast "You have not the right permissions"
+- Server tries to find the entry which should get deleted - return `{"notFound": true}` on failure
+- Appliactions toast always (even on notFound too) success message "Deleted"
