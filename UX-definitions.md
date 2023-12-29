@@ -31,3 +31,6 @@ This section defines, how the interaction from the users action throught the ser
 -- On 403 - application toast "You have not the right permissions"
 - Server tries to find the entry which should get deleted - return `{"notFound": true}` on failure
 - Appliactions toast always (even on notFound too) success message "Deleted"
+
+# Unsorted
+- Skeleton is only showing once on initial loading the component. Loading data later should be displayed with disable or loading animation.
