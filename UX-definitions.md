@@ -35,3 +35,4 @@ This section defines, how the interaction from the users action throught the ser
 # Unsorted
 - Skeleton is only showing once on initial loading the component. Loading data later should be displayed with disable or loading animation.
 - Pagination: Changing any filter property or items per page, the results should start from page 1.
+- Every page is with his filters and states reachable througth a single url. It must be can shared with others or saved as bookmark in the browser to get fast to a specific state of page.
