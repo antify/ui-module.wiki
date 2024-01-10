@@ -12,9 +12,6 @@ Inputs get validated in following usecases:
 ## Server side
 - On reading the request body from a http request (post or put), all elements of the whole form get validated
 
-## General
-- Only show errors the user can solve by himself. Everything other should result in a 500 page.
-
 # CRUD behave
 This section defines, how the interaction from the users action throught the server back to the client for CRUD operations should looks like.
 
