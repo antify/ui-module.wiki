@@ -1,7 +1,7 @@
 # Routing
 Only whole page changes should get tracked in the browser history. 
 
-Changes on filtering and sorting should be writte in the page query but not into the browser history.
+Changes on filtering and sorting should be written in the page query but not into the browser history.
 
 # Validation on inputs
 
