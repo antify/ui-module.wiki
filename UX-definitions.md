@@ -1,3 +1,8 @@
+# Routing
+Only if the whole page changes should get tracked in the browser history. 
+
+Changes on filtering and sorting should be writte in the page query but not into the browser history.
+
 # Validation on inputs
 
 Inputs get validated in following usecases:
