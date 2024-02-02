@@ -38,9 +38,11 @@ This section defines, how the interaction from the users action throught the ser
 - Appliactions toast always (even on notFound too) success message "Deleted"
 
 # SSR
-SSR is not supported in the antify world. Why? Antify is concepted for applications, not for content apps like a blog, webshop or website.
+SSR is not supported in the antify world. Why? Antify is concepted for applications, not for content apps like a blog, webshop or website. Therefore the most biggest advantage, supporting SEO, does not exists anymore.
 
-SSR comes with a bunch of headaches and make thinks more complicated. But the mostly main reason is the way easier error handling.
+A big disadvantage of SSR is, it comes with a bunch of headaches and make thinks more complicated. The biggest challange is to log and detect errors if something went wrong on server to server requests.
+
+To keep things simple, we decided to not support SSR.
 
 # Unsorted
 - Skeleton is only showing once on initial loading the component. Loading data later should be displayed with disable or loading animation.
