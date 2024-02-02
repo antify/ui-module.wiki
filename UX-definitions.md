@@ -37,6 +37,11 @@ This section defines, how the interaction from the users action throught the ser
 - Server tries to find the entry which should get deleted - return `{"notFound": true}` on failure
 - Appliactions toast always (even on notFound too) success message "Deleted"
 
+# SSR
+SSR is not supported in the antify world. Why? Antify is concepted for applications, not for content apps like a blog, webshop or website.
+
+SSR comes with a bunch of headaches and make thinks more complicated. But the mostly main reason is the way easier error handling.
+
 # Unsorted
 - Skeleton is only showing once on initial loading the component. Loading data later should be displayed with disable or loading animation.
 - Pagination: Changing any filter property or items per page, the results should start from page 1.
