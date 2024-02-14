@@ -2,6 +2,11 @@
 
 TODO:: clean it up
 
+# Versions
+- Default CRUD
+- Only editing through table
+- Mixing of both?
+
 ## Read (listing)
 
 ### Filter
