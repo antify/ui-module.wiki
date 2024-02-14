@@ -9,6 +9,8 @@ TODO:: clean it up
 ### Sort
 
 ### Paginate
+#### Items per page
+#### Pagination
 
 ### Duplicate
 
